@@ -1,0 +1,240 @@
+[
+  {
+    "id": "tec_enfermeria",
+    "area": "Salud",
+    "title": "Técnico en Enfermería",
+    "route": "tecnica",
+    "duration": "5 semestres",
+    "saturation": "media",
+    "desc": "Atención y cuidado de usuarios en contextos clínicos y comunitarios.",
+    "areas": [
+      "Anatomía básica",
+      "Procedimientos clínicos",
+      "Atención usuaria"
+    ],
+    "outs": [
+      "Centros de salud",
+      "Clínicas",
+      "Atención primaria"
+    ],
+    "path": "Articulación a Enfermería o Gestión de Centros de Salud."
+  },
+  {
+    "id": "ing_soft",
+    "area": "TIC",
+    "title": "Ingeniería en Software",
+    "route": "profesional",
+    "duration": "8–10 semestres",
+    "saturation": "baja",
+    "desc": "Diseño, desarrollo y mantenimiento de software y sistemas.",
+    "areas": [
+      "Programación",
+      "Arquitectura",
+      "Pruebas"
+    ],
+    "outs": [
+      "Desarrollador",
+      "DevOps",
+      "QA"
+    ],
+    "path": "Magíster o especializaciones (datos, IA, seguridad)."
+  },
+  {
+    "id": "tec_domotica",
+    "area": "Industria",
+    "title": "Técnico en Domótica e Inmótica",
+    "route": "tecnica",
+    "duration": "4–5 semestres",
+    "saturation": "baja",
+    "desc": "Automatización residencial y de edificios, IoT aplicado.",
+    "areas": [
+      "Electricidad",
+      "Sistemas de control",
+      "IoT"
+    ],
+    "outs": [
+      "Integrador domótico",
+      "Técnico de instalaciones"
+    ],
+    "path": "Articulación a Ingeniería en Automatización."
+  },
+  {
+    "id": "ing_gestion_salud",
+    "area": "Gestión",
+    "title": "Ingeniería en Gestión de Centros de Salud",
+    "route": "profesional",
+    "duration": "8 semestres",
+    "saturation": "media",
+    "desc": "Gestión de operaciones y calidad en servicios de salud.",
+    "areas": [
+      "Procesos",
+      "Calidad",
+      "Datos en salud"
+    ],
+    "outs": [
+      "Gestor de clínica",
+      "Coordinador de calidad"
+    ],
+    "path": "Diplomados en gestión sanitaria / calidad."
+  },
+  {
+    "id": "tec_mecanica",
+    "area": "Industria",
+    "title": "Técnico en Mecánica Industrial",
+    "route": "tecnica",
+    "duration": "4–5 semestres",
+    "saturation": "media",
+    "desc": "Mantenimiento de equipos, lectura de planos, procesos industriales.",
+    "areas": [
+      "Mecánica",
+      "Mantenimiento",
+      "Seguridad"
+    ],
+    "outs": [
+      "Talleres",
+      "Industria",
+      "Servicios técnicos"
+    ],
+    "path": "Articulación a Ingeniería Mecánica."
+  },
+  {
+    "id": "trabajo_social",
+    "area": "Educación",
+    "title": "Trabajo Social",
+    "route": "profesional",
+    "duration": "8–10 semestres",
+    "saturation": "media",
+    "desc": "Intervención social, políticas públicas, gestión comunitaria.",
+    "areas": [
+      "Intervención",
+      "Políticas públicas",
+      "Investigación social"
+    ],
+    "outs": [
+      "Municipios",
+      "ONGs",
+      "Servicios públicos"
+    ],
+    "path": "Diplomados/Magíster en áreas de especialización."
+  },
+  {
+    "id": "prevencion_riesgos",
+    "area": "Seguridad",
+    "title": "Técnico en Prevención de Riesgos",
+    "route": "tecnica",
+    "duration": "4–5 semestres",
+    "saturation": "baja",
+    "desc": "Gestión de seguridad y salud ocupacional, normativa y control.",
+    "areas": [
+      "Normativa",
+      "Inspección",
+      "Capacitación"
+    ],
+    "outs": [
+      "Empresas",
+      "Consultoras",
+      "Minería"
+    ],
+    "path": "Ingeniería en Prevención / Gestión HSE."
+  },
+  {
+    "id": "tec_paramedico_rescate",
+    "area": "Salud",
+    "title": "Técnico Paramédico en Rescate",
+    "route": "tecnica",
+    "duration": "4–5 semestres",
+    "saturation": "media",
+    "desc": "Atención prehospitalaria, rescate y soporte vital básico.",
+    "areas": [
+      "RCP",
+      "Trauma básico",
+      "Rescate vehicular"
+    ],
+    "outs": [
+      "Servicios de emergencia",
+      "Clínicas",
+      "Transporte sanitario"
+    ],
+    "path": "Articulación a carreras de Urgencia/Rescate avanzado."
+  },
+  {
+    "id": "ing_ambiental",
+    "area": "Medioambiente",
+    "title": "Ingeniería Ambiental",
+    "route": "profesional",
+    "duration": "8–10 semestres",
+    "saturation": "media",
+    "desc": "Gestión ambiental, evaluación de impacto, normativas.",
+    "areas": [
+      "Evaluación ambiental",
+      "Calidad del aire/agua",
+      "Gestión de residuos"
+    ],
+    "outs": [
+      "Consultoras",
+      "Industria",
+      "Sector público"
+    ],
+    "path": "Postgrados en evaluación ambiental/energías."
+  },
+  {
+    "id": "tec_educ_parvulos",
+    "area": "Educación",
+    "title": "Técnico en Educación Parvularia",
+    "route": "tecnica",
+    "duration": "4–5 semestres",
+    "saturation": "media",
+    "desc": "Apoyo pedagógico y cuidado en primera infancia.",
+    "areas": [
+      "Desarrollo infantil",
+      "Planificación",
+      "Evaluación"
+    ],
+    "outs": [
+      "Jardines infantiles",
+      "Fundaciones",
+      "Municipios"
+    ],
+    "path": "Articulación a Pedagogía en Educación Parvularia."
+  },
+  {
+    "id": "administracion",
+    "area": "Gestión",
+    "title": "Técnico en Administración",
+    "route": "tecnica",
+    "duration": "4–5 semestres",
+    "saturation": "alta",
+    "desc": "Gestión operativa, contabilidad básica, procesos y atención.",
+    "areas": [
+      "Procesos",
+      "Contabilidad básica",
+      "Atención cliente"
+    ],
+    "outs": [
+      "PyMES",
+      "Retail",
+      "Servicios"
+    ],
+    "path": "Ingeniería en Administración/Control de Gestión."
+  },
+  {
+    "id": "analisis_datos",
+    "area": "TIC",
+    "title": "Analítica y Ciencia de Datos (Ing.)",
+    "route": "profesional",
+    "duration": "8–10 semestres",
+    "saturation": "baja",
+    "desc": "Modelado, visualización y toma de decisiones basada en datos.",
+    "areas": [
+      "Estadística",
+      "Programación",
+      "Machine Learning"
+    ],
+    "outs": [
+      "Data Analyst",
+      "Data Scientist",
+      "BI"
+    ],
+    "path": "Diplomados/Magíster en Datos/IA."
+  }
+]
